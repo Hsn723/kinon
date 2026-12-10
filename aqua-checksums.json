@@ -1,0 +1,14 @@
+{
+  "checksums": [
+    {
+      "id": "github_release/github.com/pre-commit/pre-commit/v4.7.0/pre-commit-4.7.0.pyz",
+      "checksum": "393488513AED286D7A5A978A1FE79B2F5A8802927242A2D241FF10C1A8E8C885",
+      "algorithm": "sha256"
+    },
+    {
+      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.599.0/registry.yaml",
+      "checksum": "60B03E1C70778C1DA33C48F4E2BC73FC8B23AC3BC8CCF33FD2F6EF1411B202DB",
+      "algorithm": "sha256"
+    }
+  ]
+}

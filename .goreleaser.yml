@@ -1,0 +1,30 @@
+project_name: kinon
+builds:
+  - skip: true
+checksum:
+  name_template: 'checksums.txt'
+snapshot:
+  version_template: "{{ .Tag }}-next"
+changelog:
+  use: github-native
+source:
+  enabled: true
+sboms:
+  - id: archive
+    artifacts: archive
+    env:
+      - AQUA_GLOBAL_CONFIG={{ .Env.AQUA_GLOBAL_CONFIG }}
+  - id: source
+    artifacts: source
+    env:
+      - AQUA_GLOBAL_CONFIG={{ .Env.AQUA_GLOBAL_CONFIG }}
+signs:
+  - cmd: cosign
+    signature: '${artifact}.sigstore.json'
+    args:
+      - sign-blob
+      - --yes
+      - '--bundle=${signature}'
+      - '${artifact}'
+    artifacts: all
+    output: true
